@@ -1,4 +1,4 @@
-num=int(input("Enter the number:"))
+num= int(input(" Enter the number:"))
 factorial=1
 if num<0:
     print("Factorial does not exists for negative numbers.")
