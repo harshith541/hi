@@ -10,7 +10,7 @@ int main() {
          isPrime = 0;
     } else {
            for (i = 2; i <= n / 2; i++) {
-            if (n % i == 0) {
+            if  (n % i == 0) {
                 isPrime = 0;
                 break;
             }
@@ -20,7 +20,7 @@ int main() {
     if (isPrime)
              printf(" %d is a Prime Number.\n",n);
     else
-           printf("  %d is Not a Prime Number.\n",n);
+             printf("  %d is Not a Prime Number.\n",n);
 
          
 
